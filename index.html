@@ -1,0 +1,117 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>aakanksha · portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=Geist+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#efe2cf;--pink:#f8e3e8;--dark:#141218;--ink:#33272b}
+*{margin:0;padding:0;box-sizing:border-box}body{background:var(--cream);color:var(--ink);font:400 16px Inter,system-ui,sans-serif}
+a{color:inherit}.mono{font-family:'Geist Mono',monospace;font-size:12px;letter-spacing:.08em}i,em,.serif{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.pill{display:inline-block;font:400 .8em 'Geist Mono',monospace;background:linear-gradient(#fff,#f7eaf0);border:1px solid #e8d3dc;border-radius:99px;padding:.05em .6em;text-decoration:none}
+.gem{display:inline-grid;place-items:center;width:1.25em;height:1.25em;border-radius:35%;font-style:normal;font-size:.9em;vertical-align:middle;margin-left:.15em;background:radial-gradient(circle at 30% 25%,#fff,#f6dbe6 55%,#d9cdf0);box-shadow:0 4px 10px #b9789444,inset 0 -3px 6px #fff}
+.pearl{background:linear-gradient(135deg,#fbe4ec,#fff 35%,#e4ecfb 65%,#f4e3f6)}
+#hero{height:320vh}#hero .pin{background:var(--cream)}
+#who{position:absolute;left:4vw;top:38%;max-width:230px}#who p+p{margin-top:12px;line-height:1.35}
+#stage{position:relative;width:min(440px,88vw);height:92vh;align-self:flex-end;transform-origin:50% 70%}
+#stage svg.me,#stage img.me{position:absolute;bottom:0;left:0;width:100%;height:100%;object-fit:contain;object-position:bottom}
+#lap{position:absolute;left:18%;width:64%;top:61%;aspect-ratio:1.55;border:7px solid #2b2529;border-radius:12px;padding:14px;display:grid;place-items:center;text-align:center;font-size:clamp(12px,2vh,19px)}
+#lap:after{content:"";position:absolute;left:-9%;right:-9%;bottom:-19px;height:12px;border-radius:3px 3px 14px 14px;background:linear-gradient(#e9c9cf,#b9949c)}
+#about{height:300vh;margin-top:-100vh;position:relative;opacity:0}#about .pin{background:radial-gradient(at 20% 10%,#fcd9e4,transparent 60%),radial-gradient(at 85% 90%,#e3e6fb,transparent 55%),var(--pink)}
+.big{font-size:clamp(22px,3.4vw,50px);line-height:1.45;max-width:1150px;padding:0 5vw;letter-spacing:-.01em}
+.w{opacity:.13;transition:opacity .25s}.w.on{opacity:1}
+.dark{background:var(--dark);color:#f4eee8}
+#feat{min-height:100vh;display:flex;gap:5vw;align-items:center;justify-content:center;padding:80px 5vw;flex-wrap:wrap}
+#feat .txt{max-width:360px}#feat h2,.slide h3{font:italic 400 clamp(38px,5vw,72px)/1 'Instrument Serif',serif;margin:14px 0}
+#feat p,.slide p{opacity:.75;line-height:1.5}
+.podium{width:min(760px,92vw)}.podium video{width:100%;display:block;border-radius:16px 16px 0 0;background:#000}.podium div{padding:18px;text-align:center;color:var(--ink);border-radius:0 0 6px 6px;box-shadow:0 0 60px #f3cfe055}
+#work{height:420vh}#work .pin{display:grid;grid-template-columns:300px 1fr;gap:4vw;padding:6vh 6vw;align-content:center}
+.info{position:relative;min-height:320px}.slide{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .4s}.slide.on{opacity:1;pointer-events:auto}.slide .pill{color:#f4eee8;background:none;border-color:#ffffff44;margin-top:16px}
+.screen{position:relative;aspect-ratio:16/9;max-height:66vh;width:100%}
+.shot{position:absolute;inset:0;display:grid;place-items:center;text-align:center;border-radius:6px;color:var(--ink);opacity:0;transition:opacity .4s;background-size:cover;background-position:center;box-shadow:0 0 70px #ffe9f222}.shot.on{opacity:1}
+#proj{grid-column:1/-1;justify-self:start;cursor:pointer;background:none;border:0;color:#f4eee8;display:flex;align-items:center;gap:16px}
+#cook,#hi,#call{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:80px 0}
+#cook{background:var(--pink)}.rise{opacity:0;transform:translateY(40px);transition:.8s}.rise.in{opacity:1;transform:none}
+.btn{background:var(--ink);color:#fff;border-radius:99px;padding:15px 34px;text-decoration:none;font-weight:500}
+#cal{width:min(900px,92vw);min-height:420px;border-radius:20px;display:grid;place-items:center;text-align:center;border:1px solid #e8d3dc;overflow:hidden}#cal iframe{width:100%;height:700px;border:0}
+#pod{position:fixed;right:18px;bottom:18px;width:86px;padding:10px 8px;border-radius:16px;border:1px solid #fff;box-shadow:0 10px 30px #0004;z-index:9;color:var(--ink)}
+#pod b{display:block;background:#b9c9dc;border-radius:5px;height:46px;padding:5px;font:10px 'Geist Mono',monospace}
+#pod button{display:block;margin:9px auto 0;width:62px;height:62px;border-radius:50%;border:1px solid #e3d9df;background:radial-gradient(circle,#ddd 0 22%,#fff 24%);cursor:pointer;font:9px 'Geist Mono',monospace}
+@media(max-width:800px){#who{top:7%}#work .pin{grid-template-columns:1fr;gap:12px}.info{min-height:230px}#pod{display:none}#stage{height:74vh}}
+#lap{padding:8px;text-align:left}#mini{font-size:clamp(5px,1.15vh,11px);line-height:1.5}#mini .gem{box-shadow:none}
+.steps{display:flex;align-items:flex-end;justify-content:center;gap:2px;border-bottom:2px solid #ffffff55}.podium .steps span{width:33%;height:76px;padding:10px;text-align:center;font-size:24px;color:var(--ink);border-radius:8px 8px 0 0;box-shadow:0 0 40px #f3cfe044}.podium .steps span:nth-child(2){height:112px}.steps small{display:block;font:12px 'Geist Mono',monospace}.podium video{border-radius:16px;margin-bottom:14px}
+#feat{position:relative;overflow:hidden}#feat:before{content:"";position:absolute;top:0;bottom:0;left:40%;width:50%;background:linear-gradient(#ffffff1c,#ffffff03);clip-path:polygon(42% 0,58% 0,100% 100%,0 100%);pointer-events:none}
+.heart{position:absolute;bottom:0;color:#f3c4d8;pointer-events:none;animation:up 4s linear forwards}@keyframes up{to{transform:translateY(-70vh);opacity:0}}
+#beam{position:absolute;inset:0;pointer-events:none;background:linear-gradient(20deg,#fff3 0,#fff0 70%);clip-path:polygon(13% 86%,32% 12%,92% 70%)}#work .screen,#work .info,#proj{z-index:1}
+.w.gem{transform:scale(0) rotate(-40deg);transition:transform .45s cubic-bezier(.3,1.8,.5,1),opacity .2s}.w.gem.on{transform:none}
+#pod{width:112px;padding:12px 10px 14px;border-radius:20px}#pod b{height:58px;font-size:11px}#pod button{width:84px;height:84px;box-shadow:inset 0 2px 8px #0002,0 2px 6px #0002}
+#head{transform-origin:220px 340px;transition:transform .2s}#eyes{transition:transform .12s}
+#stage img.me{left:7%;width:86%;height:auto;bottom:24%;transform-origin:50% 90%;transition:transform .2s;filter:drop-shadow(0 14px 24px #0002)}#lap{left:4%;width:92%}#stage{transform-origin:50% 78%}
+.shot{background-size:contain;background-repeat:no-repeat}.shot:nth-child(1){background-color:#fff}.shot:nth-child(2){background-color:#f5f5f5}.shot:nth-child(4){background-color:#f2f3f5}
+.shot:nth-child(3){background-color:#fafafa}
+#stage{width:min(440px,88vw,58vh)}
+.shot:nth-child(4){background-color:transparent;background-size:contain,cover!important;box-shadow:none}
+.gem{width:1.6em;height:1.6em;font-size:.68em;line-height:1;position:relative;top:-.08em}#call h2{font-weight:400;display:flex;align-items:center;gap:.25em}#call h2 .gem{top:0;margin:0}
+@media(max-width:800px){#proj img{width:120px}}
+</style></head><body>
+
+<section id="hero" data-n="01 · home"><div class="pin">
+<div id="who"><p class="mono">@aakanksha · karachi</p><p>i make AI agents, automations and smart little tools for teams.</p></div>
+<div id="stage">
+<img class="me" src="avatar.webp" alt="avatar">
+<div id="lap" class="pearl"><div id="mini"></div></div>
+</div></div></section>
+
+<section id="about" data-n="02 · about me"><div class="pin"><p class="big" id="bio">hi, i'm aakanksha, an <i>engineer</i> in karachi <span class="gem">🌆</span> who makes things with <i>AI</i> <span class="gem">✨</span>. i studied <span class="pill">computer science</span> <span class="gem">💻</span>, interned at <i>wavetec</i> and <i>avanza</i>, and built a system that reads <b>emotions from brain signals</b> <span class="gem">🧠</span>. these days i build <i>AI automations</i> for hiring, finance and real estate <span class="gem">🏡</span>, plus chatbots and other AI tools <span class="gem">💬</span>. and i code, <i>ofc</i>. this portfolio too.</p></div></section>
+
+<section id="feat" class="dark" data-n="03 · my favourite build">
+<div class="txt rise"><span class="mono">MY FAVOURITE BUILD</span><h2>real estate assistant</h2><p>chats with house hunters, finds listings, saves their details and books viewings, so no lead gets lost.</p><p class="mono" style="margin-top:24px">got something boring that needs automating? <a href="#hi">say hi</a></p></div>
+<div class="podium rise"><video src="clip.mp4" autoplay muted loop playsinline></video></div></section>
+
+<section id="work" class="dark" data-n="04 · things i've built"><div class="pin">
+<div class="info" id="info"></div><div class="screen" id="screen"></div><i id="beam"></i>
+<button id="proj" aria-label="next slide"><img src="projector.webp" alt="" width="190"><span class="mono">click the projector for the next slide</span></button>
+</div></section>
+
+<section id="cook" data-n="05 · what's cooking"><p class="big rise">i'm building my own <i>startup</i> <span class="gem">🚀</span>: one place for anything you need with AI. agents, automations, chatbots, <i>you name it</i>.</p><span class="pill rise">still in progress · stay tuned</span></section>
+
+<section id="hi" data-n="06 · say hi"><p class="big rise">want to build something together? <a href="#call"><i>book a call</i></a>, email me at <a class="pill" href="mailto:aakanksha.pardeep@gmail.com">aakanksha.pardeep@gmail.com</a> or say hi on linkedin, <a href="https://www.linkedin.com/in/aakankshapardeep/"><i>aakanksha pardeep</i></a>. <span class="gem">👋</span></p></section>
+
+<section id="call" data-n="07 · book a call"><h2 class="big rise">book a <i>call</i> <span class="gem">📅</span></h2><div id="cal" class="pearl rise"></div><a class="btn" href="https://calendly.com/aakanksha-pardeep/intro-call" target="_blank" rel="noopener">open calendly ↗</a><p class="mono">aakanksha · karachi · 2026</p></section>
+
+<div id="pod" class="pearl"><b id="now">01 · home</b><button id="next" aria-label="next section">▶❙❙</button></div>
+<script>
+/* ===== FILL THESE IN ===== */
+const CALENDLY="https://calendly.com/aakanksha-pardeep/intro-call";            // your calendly link
+
+const PROJECTS=[ // [name, line, link, link label, screenshot file]
+["neurotrack","reads emotions from brain signals, for people who can't say they're in pain.","old.html#research","read the research","neurotrack.webp"],
+["financial analyzer","excel files go into a folder, finished reports come out. no clicking.","demo.html?project=AI+Financial+Analyzer","try the demo","financial.webp"],
+["resume analyzer","10 resumes in, scores, gaps and interview questions out.","demo.html?project=ATS+Resume+Analyzer","try the demo","resume.webp"],
+["squared","split bills, not friendships.","https://squaredapp.vercel.app/","open the app","squared.webp"]];
+/* ========================= */
+const $=s=>document.querySelector(s),clamp=v=>Math.max(0,Math.min(1,v));
+$('#cal').innerHTML=CALENDLY?`<iframe src="${CALENDLY}" title="book a call"></iframe>`:`<div><p class="serif" style="font-size:34px">pick a time that works</p><p class="mono" style="margin-top:12px">your calendly goes here</p></div>`;
+PROJECTS.forEach(([n,d,u,l,img],i)=>{
+$('#info').insertAdjacentHTML('beforeend',`<div class="slide"><span class="mono">0${i+1} / 04</span><h3>${n}</h3><p>${d}</p><a class="pill" href="${u}" target="_blank" rel="noopener">${l} ↗</a></div>`);
+$('#screen').insertAdjacentHTML('beforeend',`<div class="shot pearl" ${img?`style="background-image:url('${img}')"`:''}>${img?'':`<div><p class="serif" style="font-size:clamp(30px,4vw,60px)">${n}</p><p class="mono">screenshot goes here</p></div>`}</div>`)});
+let cur=-1;const show=i=>{if(i===cur)return;cur=i;document.querySelectorAll('.slide').forEach((e,k)=>e.classList.toggle('on',k===i));document.querySelectorAll('.shot').forEach((e,k)=>e.classList.toggle('on',k===i))};
+const work=$('#work'),step=()=>(work.offsetHeight-innerHeight)/4;
+$('#proj').onclick=()=>scrollTo({top:work.offsetTop+step()*((cur+1)%4+.5),behavior:'smooth'});
+const bio=$('#bio');[...bio.childNodes].forEach(n=>{if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(t=>{if(!t.trim())return f.append(t);const s=document.createElement('span');s.className='w';s.textContent=t;f.append(s)});n.replaceWith(f)}else n.classList.add('w')});
+$('#mini').innerHTML=bio.innerHTML;$('#mini').querySelectorAll('.w').forEach(e=>e.classList.add('on'));
+addEventListener('pointermove',e=>{const m=$('img.me');if(m){const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;m.style.transform=`perspective(700px) translate(${x*14}px,${y*8}px) rotateY(${x*18}deg) rotateX(${-y*10}deg)`}const h=$('#head');if(!h)return;const r=h.getBoundingClientRect(),x=Math.max(-1,Math.min(1,(e.clientX-r.x-r.width/2)/(innerWidth/2))),y=Math.max(-1,Math.min(1,(e.clientY-r.y-r.height/2)/(innerHeight/2)));h.style.transform=`translate(${x*7}px,${y*5}px) rotate(${x*5}deg)`;$('#eyes').style.transform=`translate(${x*9}px,${y*7}px)`});
+const words=bio.querySelectorAll('.w'),secs=[...document.querySelectorAll('section')];
+const prog=el=>clamp(-el.getBoundingClientRect().top/(el.offsetHeight-innerHeight));
+function frame(){
+const h=prog($('#hero')),z=clamp((h-.05)/.6);
+const st=$('#stage'),lap=$('#lap'),ox=lap.offsetLeft+lap.offsetWidth/2,oy=lap.offsetTop+lap.offsetHeight/2,
+S=Math.max(innerWidth/lap.offsetWidth,innerHeight/lap.offsetHeight)*1.08,q=z*z*(3-2*z);
+st.style.transformOrigin=`${ox}px ${oy}px`;
+st.style.transform=`translate(${(innerWidth/2-st.offsetLeft-ox)*q}px,${(innerHeight/2-st.offsetTop-oy)*q}px) scale(${1+(S-1)*q})`;
+$('#who').style.opacity=1-clamp(h*5);$('#mini').style.opacity=1-clamp((h-.56)/.1);
+$('#about').style.opacity=clamp((h-.67)/.12);$('#about').style.pointerEvents=h>.72?'auto':'none';
+const a=clamp(prog($('#about'))*1.5-.2);words.forEach((w,i)=>w.classList.toggle('on',i<a*words.length));
+show(Math.min(3,Math.floor(prog(work)*4)));
+const s=secs.filter(s=>s.getBoundingClientRect().top<innerHeight/2&&!(s.id==='about'&&h<.75)).pop();if(s)$('#now').textContent=s.dataset.n}
+addEventListener('scroll',frame,{passive:true});addEventListener('resize',frame);frame();
+$('#next').onclick=()=>{const s=secs.find(s=>s.offsetTop>scrollY+10);scrollTo({top:s?s.offsetTop+(s.id==='about'?innerHeight:0):0,behavior:'smooth'})};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.2});document.querySelectorAll('.rise').forEach(e=>io.observe(e));
+</script></body></html>
